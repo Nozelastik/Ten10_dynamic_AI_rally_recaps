@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T18:27:49.317Z",
+  "updatedAt": "2026-12-07T19:59:56.452Z",
   "categories": {
     "WRC2": {
       "events": [
@@ -1507,9 +1507,221 @@
               "isDNF": true
             }
           ]
+        },
+        {
+          "season": "Season 5",
+          "folder": "R10 Japan",
+          "round": "Japan",
+          "roundCode": "JA",
+          "processedAt": "2026-12-07T19:59:49.652Z",
+          "winner": "StoryVS_TTV",
+          "podium": [
+            "StoryVS_TTV",
+            "pr0Gamer346",
+            "GTI_1990"
+          ],
+          "stageCount": 8,
+          "standings": [
+            {
+              "driver": "StoryVS_TTV",
+              "position": 1,
+              "totalTime": "00:50:59.506",
+              "points": 30,
+              "mainPoints": 25,
+              "powerStagePoints": 5,
+              "stageWins": 7,
+              "dnfStages": 0,
+              "missingStages": 0,
+              "isDNF": false
+            },
+            {
+              "driver": "pr0Gamer346",
+              "position": 2,
+              "totalTime": "00:52:03.438",
+              "points": 22,
+              "mainPoints": 18,
+              "powerStagePoints": 4,
+              "stageWins": 0,
+              "dnfStages": 0,
+              "missingStages": 0,
+              "isDNF": false
+            },
+            {
+              "driver": "GTI_1990",
+              "position": 3,
+              "totalTime": "00:52:06.913",
+              "points": 18,
+              "mainPoints": 15,
+              "powerStagePoints": 3,
+              "stageWins": 0,
+              "dnfStages": 0,
+              "missingStages": 0,
+              "isDNF": false
+            },
+            {
+              "driver": "Janeman13",
+              "position": 4,
+              "totalTime": "00:52:15.010",
+              "points": 14,
+              "mainPoints": 12,
+              "powerStagePoints": 2,
+              "stageWins": 1,
+              "dnfStages": 0,
+              "missingStages": 0,
+              "isDNF": false
+            },
+            {
+              "driver": "mk6pinnock",
+              "position": 5,
+              "totalTime": "00:52:55.279",
+              "points": 11,
+              "mainPoints": 10,
+              "powerStagePoints": 1,
+              "stageWins": 0,
+              "dnfStages": 0,
+              "missingStages": 0,
+              "isDNF": false
+            },
+            {
+              "driver": "WestQuma",
+              "position": 6,
+              "totalTime": "00:53:13.842",
+              "points": 8,
+              "mainPoints": 8,
+              "powerStagePoints": 0,
+              "stageWins": 0,
+              "dnfStages": 0,
+              "missingStages": 0,
+              "isDNF": false
+            },
+            {
+              "driver": "Tuinboon27",
+              "position": 7,
+              "totalTime": "00:54:03.488",
+              "points": 6,
+              "mainPoints": 6,
+              "powerStagePoints": 0,
+              "stageWins": 0,
+              "dnfStages": 0,
+              "missingStages": 0,
+              "isDNF": false
+            },
+            {
+              "driver": "SirDracuIa",
+              "position": 8,
+              "totalTime": "00:54:17.099",
+              "points": 4,
+              "mainPoints": 4,
+              "powerStagePoints": 0,
+              "stageWins": 0,
+              "dnfStages": 0,
+              "missingStages": 0,
+              "isDNF": false
+            },
+            {
+              "driver": "Simonayy66",
+              "position": 9,
+              "totalTime": "00:54:32.896",
+              "points": 2,
+              "mainPoints": 2,
+              "powerStagePoints": 0,
+              "stageWins": 0,
+              "dnfStages": 0,
+              "missingStages": 0,
+              "isDNF": false
+            },
+            {
+              "driver": "dannyram2025",
+              "position": 10,
+              "totalTime": "00:54:42.212",
+              "points": 1,
+              "mainPoints": 1,
+              "powerStagePoints": 0,
+              "stageWins": 0,
+              "dnfStages": 0,
+              "missingStages": 0,
+              "isDNF": false
+            },
+            {
+              "driver": "SWAD42",
+              "position": 11,
+              "totalTime": "00:55:44.347",
+              "points": 0,
+              "mainPoints": 0,
+              "powerStagePoints": 0,
+              "stageWins": 0,
+              "dnfStages": 0,
+              "missingStages": 0,
+              "isDNF": false
+            },
+            {
+              "driver": "speeedhunterr",
+              "position": 12,
+              "totalTime": "00:57:58.210",
+              "points": 0,
+              "mainPoints": 0,
+              "powerStagePoints": 0,
+              "stageWins": 0,
+              "dnfStages": 0,
+              "missingStages": 0,
+              "isDNF": false
+            },
+            {
+              "driver": "Macaroni-DogYT",
+              "position": 13,
+              "totalTime": "01:03:39.559",
+              "points": 0,
+              "mainPoints": 0,
+              "powerStagePoints": 0,
+              "stageWins": 0,
+              "dnfStages": 0,
+              "missingStages": 0,
+              "isDNF": false
+            },
+            {
+              "driver": "Schram45",
+              "position": 14,
+              "totalTime": "01:10:46.434",
+              "points": 0,
+              "mainPoints": 0,
+              "powerStagePoints": 0,
+              "stageWins": 0,
+              "dnfStages": 1,
+              "missingStages": 0,
+              "isDNF": true
+            },
+            {
+              "driver": "stjuudents",
+              "position": 15,
+              "totalTime": "03:11:53.631",
+              "points": 0,
+              "mainPoints": 0,
+              "powerStagePoints": 0,
+              "stageWins": 0,
+              "dnfStages": 0,
+              "missingStages": 7,
+              "isDNF": true
+            },
+            {
+              "driver": "Cruel971",
+              "position": 16,
+              "totalTime": "03:12:01.200",
+              "points": 0,
+              "mainPoints": 0,
+              "powerStagePoints": 0,
+              "stageWins": 0,
+              "dnfStages": 0,
+              "missingStages": 7,
+              "isDNF": true
+            }
+          ]
         }
       ],
       "storylines": [
+        "Story achieved his sixth win of the season in Japan with seven stage wins.",
+        "ProGamer secured a second-place finish in Japan, marking a strong performance for the Skoda driver.",
+        "GTI continued his consistent run by finishing third in Japan.",
+        "Schram, Stjuudents, and Cruel recorded DNFs at the Japan rally.",
         "Story achieved a clean sweep by winning all six stages at the Chile rally.",
         "GTI continued his consistent podium run by finishing second in Chile.",
         "Simon secured a third-place finish in the WRC2 category during the Chile event.",
@@ -1535,9 +1747,7 @@
         "StoryVS_TTV achieved a perfect rally by winning every stage in Mexico.",
         "GTI_1990 and Janeman13 completed the podium positions.",
         "Several drivers including Schram45, Cruel971, and butlerbee3 recorded DNFs.",
-        "StoryVS_TTV secured a dominant victory in Sweden with six stage wins.",
-        "GTI_1990 maintained a strong pace to secure second place overall.",
-        "Colesy3456 was the only driver to record a DNF in the WRC2 category."
+        "StoryVS_TTV secured a dominant victory in Sweden with six stage wins."
       ],
       "editorialHistory": [
         {
@@ -1602,6 +1812,13 @@
           "headline": "Story secures flawless victory in Chile",
           "angle": "Dominant stage-winning performance",
           "generatedAt": "2026-11-30T18:27:44.641Z"
+        },
+        {
+          "season": "Season 5",
+          "round": "R10 Japan",
+          "headline": "Story Dominates Japan with Seven Stage Wins",
+          "angle": "Dominant stage-winning performance",
+          "generatedAt": "2026-12-07T19:59:49.652Z"
         }
       ]
     },
@@ -3962,9 +4179,270 @@
               "isDNF": true
             }
           ]
+        },
+        {
+          "season": "Season 5",
+          "folder": "R10 Japan",
+          "round": "Japan",
+          "roundCode": "JA",
+          "processedAt": "2026-12-07T19:59:56.450Z",
+          "winner": "Flinnowaty",
+          "podium": [
+            "Flinnowaty",
+            "scagliox01",
+            "Cefa217"
+          ],
+          "stageCount": 8,
+          "standings": [
+            {
+              "driver": "Flinnowaty",
+              "position": 1,
+              "totalTime": "00:54:44.690",
+              "points": 40,
+              "mainPoints": 35,
+              "powerStagePoints": 5,
+              "stageWins": 4,
+              "dnfStages": 0,
+              "missingStages": 0,
+              "isDNF": false
+            },
+            {
+              "driver": "scagliox01",
+              "position": 2,
+              "totalTime": "00:55:01.953",
+              "points": 31,
+              "mainPoints": 28,
+              "powerStagePoints": 3,
+              "stageWins": 2,
+              "dnfStages": 0,
+              "missingStages": 0,
+              "isDNF": false
+            },
+            {
+              "driver": "Cefa217",
+              "position": 3,
+              "totalTime": "00:56:00.180",
+              "points": 29,
+              "mainPoints": 25,
+              "powerStagePoints": 4,
+              "stageWins": 2,
+              "dnfStages": 0,
+              "missingStages": 0,
+              "isDNF": false
+            },
+            {
+              "driver": "E69Korrea",
+              "position": 4,
+              "totalTime": "00:56:49.140",
+              "points": 24,
+              "mainPoints": 22,
+              "powerStagePoints": 2,
+              "stageWins": 0,
+              "dnfStages": 0,
+              "missingStages": 0,
+              "isDNF": false
+            },
+            {
+              "driver": "j0shM52",
+              "position": 5,
+              "totalTime": "00:56:59.370",
+              "points": 21,
+              "mainPoints": 20,
+              "powerStagePoints": 1,
+              "stageWins": 0,
+              "dnfStages": 0,
+              "missingStages": 0,
+              "isDNF": false
+            },
+            {
+              "driver": "ronnieclay15",
+              "position": 6,
+              "totalTime": "00:57:29.467",
+              "points": 18,
+              "mainPoints": 18,
+              "powerStagePoints": 0,
+              "stageWins": 0,
+              "dnfStages": 0,
+              "missingStages": 0,
+              "isDNF": false
+            },
+            {
+              "driver": "icedriver220",
+              "position": 7,
+              "totalTime": "00:58:03.722",
+              "points": 16,
+              "mainPoints": 16,
+              "powerStagePoints": 0,
+              "stageWins": 0,
+              "dnfStages": 0,
+              "missingStages": 0,
+              "isDNF": false
+            },
+            {
+              "driver": "chrism1010",
+              "position": 8,
+              "totalTime": "00:58:40.584",
+              "points": 14,
+              "mainPoints": 14,
+              "powerStagePoints": 0,
+              "stageWins": 0,
+              "dnfStages": 0,
+              "missingStages": 0,
+              "isDNF": false
+            },
+            {
+              "driver": "Valhall99",
+              "position": 9,
+              "totalTime": "00:58:42.459",
+              "points": 12,
+              "mainPoints": 12,
+              "powerStagePoints": 0,
+              "stageWins": 0,
+              "dnfStages": 0,
+              "missingStages": 0,
+              "isDNF": false
+            },
+            {
+              "driver": "spiltrock21",
+              "position": 10,
+              "totalTime": "00:58:52.368",
+              "points": 11,
+              "mainPoints": 11,
+              "powerStagePoints": 0,
+              "stageWins": 0,
+              "dnfStages": 0,
+              "missingStages": 0,
+              "isDNF": false
+            },
+            {
+              "driver": "Motsky",
+              "position": 11,
+              "totalTime": "00:59:05.581",
+              "points": 10,
+              "mainPoints": 10,
+              "powerStagePoints": 0,
+              "stageWins": 0,
+              "dnfStages": 0,
+              "missingStages": 0,
+              "isDNF": false
+            },
+            {
+              "driver": "MorhysVonToto",
+              "position": 12,
+              "totalTime": "01:00:39.692",
+              "points": 9,
+              "mainPoints": 9,
+              "powerStagePoints": 0,
+              "stageWins": 0,
+              "dnfStages": 0,
+              "missingStages": 0,
+              "isDNF": false
+            },
+            {
+              "driver": "Henrey_2004",
+              "position": 13,
+              "totalTime": "01:01:08.138",
+              "points": 8,
+              "mainPoints": 8,
+              "powerStagePoints": 0,
+              "stageWins": 0,
+              "dnfStages": 0,
+              "missingStages": 0,
+              "isDNF": false
+            },
+            {
+              "driver": "LordAltgard",
+              "position": 14,
+              "totalTime": "01:01:56.787",
+              "points": 7,
+              "mainPoints": 7,
+              "powerStagePoints": 0,
+              "stageWins": 0,
+              "dnfStages": 0,
+              "missingStages": 0,
+              "isDNF": false
+            },
+            {
+              "driver": "Dowgzilla",
+              "position": 15,
+              "totalTime": "01:02:25.887",
+              "points": 6,
+              "mainPoints": 6,
+              "powerStagePoints": 0,
+              "stageWins": 0,
+              "dnfStages": 0,
+              "missingStages": 0,
+              "isDNF": false
+            },
+            {
+              "driver": "Krzychu_Kadettem",
+              "position": 16,
+              "totalTime": "01:02:34.672",
+              "points": 5,
+              "mainPoints": 5,
+              "powerStagePoints": 0,
+              "stageWins": 0,
+              "dnfStages": 0,
+              "missingStages": 0,
+              "isDNF": false
+            },
+            {
+              "driver": "Nightram15",
+              "position": 17,
+              "totalTime": "01:05:20.490",
+              "points": 4,
+              "mainPoints": 4,
+              "powerStagePoints": 0,
+              "stageWins": 0,
+              "dnfStages": 0,
+              "missingStages": 0,
+              "isDNF": false
+            },
+            {
+              "driver": "novagsi20",
+              "position": 18,
+              "totalTime": "01:21:22.873",
+              "points": 3,
+              "mainPoints": 3,
+              "powerStagePoints": 0,
+              "stageWins": 0,
+              "dnfStages": 2,
+              "missingStages": 0,
+              "isDNF": true
+            },
+            {
+              "driver": "The_Ghost1309",
+              "position": 19,
+              "totalTime": "01:24:56.340",
+              "points": 2,
+              "mainPoints": 2,
+              "powerStagePoints": 0,
+              "stageWins": 0,
+              "dnfStages": 3,
+              "missingStages": 0,
+              "isDNF": true
+            },
+            {
+              "driver": "SubaruNyx",
+              "position": 20,
+              "totalTime": "01:41:44.182",
+              "points": 1,
+              "mainPoints": 1,
+              "powerStagePoints": 0,
+              "stageWins": 0,
+              "dnfStages": 7,
+              "missingStages": 0,
+              "isDNF": true
+            }
+          ]
         }
       ],
       "storylines": [
+        "Flinnowaty secures his second rally victory of the season in Japan",
+        "Flinnowaty reaches 245 career points following his performance in Japan",
+        "Scagliox maintains his championship momentum with a second-place finish in Japan",
+        "Cefa secures his fourth podium finish of the season",
+        "Three drivers including Novagsi, The Ghost, and SubaruNyx recorded DNFs during the Japan event",
         "Flinnowaty secures his first rally victory of the season in Chile",
         "Flinnowaty reaches 205 career points with his win in Chile",
         "Cefa takes second place in Chile, marking his third podium of the season",
@@ -3989,12 +4467,7 @@
         "Cefa217 wins the Power Stage in Estonia despite a DNF earlier in the rally",
         "Four drivers including Cefa217, spiltrock, novagsi20, and WRC Player recorded DNFs",
         "SubaruNyx claims second season victory with six stage wins in Portugal",
-        "Cefa217 secures the Power Stage win and second place overall",
-        "Five drivers including icedriver220 and MorhysVonToto recorded DNFs",
-        "scagliox01 secures a victory in Croatia with 35 points",
-        "SubaruNyx wins the Power Stage despite finishing eleventh overall due to penalties",
-        "Rulzlana and nwsmith89 are the recorded DNFs for the Croatia rally",
-        "SubaruNyx secures first win of the season in Mexico"
+        "Cefa217 secures the Power Stage win and second place overall"
       ],
       "editorialHistory": [
         {
@@ -4059,6 +4532,13 @@
           "headline": "Flinnowaty breaks through in Chile",
           "angle": "First victory of the season",
           "generatedAt": "2026-11-30T18:27:49.316Z"
+        },
+        {
+          "season": "Season 5",
+          "round": "R10 Japan",
+          "headline": "Flinnowaty Dominates in Japan",
+          "angle": "Dominant win",
+          "generatedAt": "2026-12-07T19:59:56.450Z"
         }
       ]
     }

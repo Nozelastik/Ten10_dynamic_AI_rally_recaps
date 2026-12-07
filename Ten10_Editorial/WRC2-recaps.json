@@ -2,19 +2,19 @@
   "version": 1,
   "latest": {
     "season": "Season 5",
-    "round": "R9 Chile",
-    "roundName": "Chile",
-    "roundCode": "CH",
+    "round": "R10 Japan",
+    "roundName": "Japan",
+    "roundCode": "JA",
     "category": "WRC2",
-    "headline": "Story secures flawless victory in Chile",
-    "paragraph": "Story delivered a masterclass in the WRC2 category at Rally Chile, securing a perfect performance by winning all six stages. He completed the event in 55 minutes 38 seconds, finishing well clear of his closest rival. GTI maintained his remarkable consistency, clinching second place to earn 21 points, while Simon rounded out the podium. The rally proved challenging for the field, as Macaroni-Dog and Colesy were forced to retire early. With this dominant win, Story extends his impressive run, demonstrating exceptional pace while navigating the demanding Chilean stages with precision.",
+    "headline": "Story Dominates Japan with Seven Stage Wins",
+    "paragraph": "Story secured another commanding victory at the Japan rally, adding 30 points to his tally after winning seven of the eight stages. He completed the event in 50 minutes 59 seconds. ProGamer claimed second place, finishing 63.932 seconds behind the leader, while GTI rounded out the podium. Janeman managed to secure a single stage win during the event, though he finished fourth overall. Elsewhere, the field faced various challenges, with Schram, Stjuudents, and Cruel unable to finish the rally, resulting in DNFs as they navigated the technical stages throughout the weekend.",
     "angle": "Dominant stage-winning performance",
-    "generatedAt": "2026-11-30T18:27:44.641Z",
+    "generatedAt": "2026-12-07T19:59:49.652Z",
     "winner": "StoryVS_TTV",
     "podium": [
       "StoryVS_TTV",
-      "GTI_1990",
-      "Simonayy66"
+      "pr0Gamer346",
+      "GTI_1990"
     ]
   }
 }
